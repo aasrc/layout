@@ -1,0 +1,5 @@
+# The scripts run in Linux, WSL and the iic-osic-tools container: LF on every machine, also in a Windows checkout.
+*.sh text eol=lf
+*.tcl text eol=lf
+*.py text eol=lf
+*.spice text eol=lf

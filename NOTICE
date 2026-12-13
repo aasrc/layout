@@ -1,0 +1,14 @@
+aasrc/layout
+Copyright 2026 Zettaflops LLC.
+
+Licensed under the Apache License, Version 2.0 (the file LICENSE).
+
+The tools the flow runs (Magic, netgen, OpenROAD, ngspice) and the SkyWater SKY130 PDK are not included; they come with
+the IIC-OSIC-TOOLS image, under their own licenses. The SKY130 PDK is Copyright 2020 The SkyWater PDK Authors, licensed
+under the Apache License, Version 2.0. The layout cell is drawn from the PDK's design rules; the files a run writes
+(layouts, LEF, DEF, SPEF, extracted netlists) are made with the PDK's technology files.
+
+The 4LAL rings, their library and benches are in aasrc/4LAL (Apache License 2.0), which this flow reads.
+
+Written by Erik DeBenedictis, Zettaflops LLC, with Claude (Anthropic), an AI model, as collaborator. Claude wrote
+the scripts.

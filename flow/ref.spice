@@ -1,0 +1,5 @@
+* PASS from 2L.cir (one switch; 4LAL's t-gate)
+.subckt PASS D GT GC S nsub psub
+XM10 D GT S nsub sky130_fd_pr__nfet_01v8 w=0.5 l=0.15
+XM11 D GC S psub sky130_fd_pr__pfet_01v8 w=0.5 l=0.15
+.ends
